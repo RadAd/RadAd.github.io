@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>RSS Feed Reader</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>RSS to Webpage</h1>
+      <div class="controls">
+        <input
+          type="url"
+          id="feedUrl"
+          placeholder="Enter RSS or Atom feed URL..."
+          value="https://hnrss.org"
+        />
+        <button id="loadBtn">Load Feed</button>
+      </div>
+      <div id="status" class="status"></div>
+    </header>
+
+    <main id="output"></main>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
